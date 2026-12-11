@@ -5,12 +5,12 @@ go 1.26.0
 require (
 	github.com/cristalhq/jwt/v5 v5.4.0
 	github.com/gabriel-vasile/mimetype v1.4.16
-	github.com/goforj/godump v1.10.0
+	github.com/goforj/godump v1.11.0
 	github.com/samber/lo v1.53.0
 	github.com/spf13/cast v1.10.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.61.0
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
+	golang.org/x/exp v0.0.0-20261211212107-2c960c75c82f
 )
 
 require (
