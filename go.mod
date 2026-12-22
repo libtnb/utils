@@ -9,7 +9,7 @@ require (
 	github.com/spf13/cast v1.11.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.62.0
-	golang.org/x/exp v0.0.0-20261218190411-d2ce13eaf1d9
+	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
 )
 
 require (
